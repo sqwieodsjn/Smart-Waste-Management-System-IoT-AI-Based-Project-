@@ -53,12 +53,10 @@ This project aims to promote **smart waste handling**, reduce human involvement,
 
 ## 🖼️ Sample Output
 
-> *(Add images or GIFs of your system here)*
-> Example:
->
-> * Detected waste with bounding boxes
-> * Waste sorting process
-> * Telegram alert message screenshot
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/6a98c6bb-2975-49cb-9931-041ce74d97c8" />
+<img width="1366" height="768" alt="Screenshot 2025-11-23 145656" src="https://github.com/user-attachments/assets/53781441-53b7-4509-adb5-b9d3a968beb2" />
+<img width="1366" height="768" alt="Screenshot 2025-11-23 145548" src="https://github.com/user-attachments/assets/67f82b62-eafa-422f-b267-57973588d4b1" />
+<img width="1366" height="768" alt="Screenshot 2025-11-23 145608" src="https://github.com/user-attachments/assets/d687cf2c-c0de-4bc4-88f3-3f55e811d8de" />
 
 ---
 
@@ -67,7 +65,7 @@ This project aims to promote **smart waste handling**, reduce human involvement,
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/smart-waste-management-system.git
+git clone https://github.com/https://github.com/sqwieodsjn/smart-waste-management-system.git
 cd smart-waste-management-system
 ```
 
